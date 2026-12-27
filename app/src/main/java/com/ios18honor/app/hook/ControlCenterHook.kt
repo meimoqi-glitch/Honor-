@@ -2,7 +2,7 @@ package com.ios18honor.app.hook
 
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XC_MethodHook
-import de.robv.android.xposed.MethodHookParam
+import de.robv.android.xposed.XC_MethodHook.MethodHookParam
 
 object ControlCenterHook {
     // ⚠️ 需要根据你手机上实际的 SystemUI 类名填写。
