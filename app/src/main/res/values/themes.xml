@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IOS18Honor" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ios_primary</item>
+        <item name="android:windowBackground">@color/ios_background</item>
+    </style>
+</resources>

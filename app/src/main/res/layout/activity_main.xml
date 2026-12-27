@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F2F7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="iOS 18 风格通知中心"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="在 Honor MagicOS 11 上启用类似 iOS 18 的下拉通知中心与控制中心效果"
+            android:textSize="14sp"
+            android:textColor="#8E8E93"
+            android:layout_marginBottom="24dp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_enabled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="启用 iOS 18 风格通知中心"
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1px"
+            android:background="#C7C7CC"
+            android:layout_marginBottom="20dp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switch_include_cc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="下拉时包含控制中心"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="毛玻璃模糊浓度"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_blur"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:value="0.6"
+            android:valueFrom="0.0"
+            android:valueTo="1.0"
+            android:stepSize="0.1"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="通知中心圆角半径"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_radius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:value="24"
+            android:valueFrom="0"
+            android:valueTo="40"
+            android:stepSize="1"
+            android:layout_marginBottom="30dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="配置修改后会立即生效，无需重启。若效果未出现，请在 LSPosed 中确认模块已启用并勾选 com.android.systemui 作用域。"
+            android:textSize="12sp"
+            android:textColor="#8E8E93" />
+
+    </LinearLayout>
+</ScrollView>
