@@ -28,7 +28,7 @@
             android:value="true" />
         <meta-data
             android:name="xposedminversion"
-            android:value="102" />
+            android:value="82" />
         <meta-data
             android:name="xposeddescription"
             android:value="iOS 18 风格通知中心下拉效果与控制中心集成（适配 Honor MagicOS 11）" />
