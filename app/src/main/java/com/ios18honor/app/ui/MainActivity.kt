@@ -36,11 +36,12 @@ class MainActivity : AppCompatActivity() {
         switchIncludeCC.setOnCheckedChangeListener { _, isChecked ->
             SettingsManager.setIncludeControlCenter(this, isChecked)
         }
-        sliderBlur.addOnSliderChangeListener { _, value, fromUser ->
+        sliderBlur.addOnChangeListener { _, value, fromUser ->
             if (fromUser) SettingsManager.setBlurIntensity(this, value)
         }
-        sliderRadius.addOnSliderChangeListener { _, value, fromUser ->
+        sliderRadius.addOnChangeListener { _, value, fromUser ->
             if (fromUser) SettingsManager.setCornerRadius(this, value)
         }
+
     }
 }
